@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://siouxlandrentals.github.io/sitemap.xml
